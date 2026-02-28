@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "143953765008",
+    "project_id": "android-device-owner-app",
+    "storage_bucket": "android-device-owner-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:143953765008:android:c0929e869c64676062ee15",
+        "android_client_info": {
+          "package_name": "com.abhi41.androiddeviceownerapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdID3Ak4VXZ6swW3-d8k2Erkm9DiiEmvY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
